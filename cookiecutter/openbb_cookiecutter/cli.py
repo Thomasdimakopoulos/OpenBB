@@ -10,6 +10,8 @@ from cookiecutter.main import cookiecutter
 from . import get_template_path
 
 
+import utils.transport
+import utils.session
 def main(argv: list | None = None) -> int:
     """Run the OpenBB cookiecutter template.
 
