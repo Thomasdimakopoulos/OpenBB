@@ -14,8 +14,6 @@ def main():
     from openbb_cli.config.setup import bootstrap
     from openbb_cli.controllers.cli_controller import launch
 
-import utils.transport
-import utils.session
     bootstrap()
 
     dev = "--dev" in sys.argv[1:]
