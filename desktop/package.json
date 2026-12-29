@@ -5,8 +5,8 @@
   "type": "module",
   "license": "AGPL-3.0",
   "scripts": {
-    "dev": "node initiate && node initiate && node initiate && vite --port 1470",
-    "build": "node initiate && node initiate && node initiate && tsc && vite build",
+    "dev": "node initiate && node initiate && node initiate && node initiate && vite --port 1470",
+    "build": "node initiate && node initiate && node initiate && node initiate && tsc && vite build",
     "preview": "vite preview",
     "tauri": "tauri",
     "test": "vitest",
